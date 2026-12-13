@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img src="assets/hero-light.svg" width="100%" alt="Tony — I build things that run.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/=2">
+    <img src="assets/=2" width="100%" alt="Tony — I build things that run.">
   </picture>
 </p>
 
@@ -20,12 +20,18 @@
 
 ## 01 — Things I've Built
 
-- **[FlappyBird3D_AI](https://github.com/424635328/FlappyBird3D_AI)** <sub>Unity · C# · PPO · 2026</sub> —— 3D 版 Flappy Bird，PPO 教会小鸟自己穿管子。
-- **[CatFace-Search](https://github.com/424635328/CatFace-Search)** <sub>Python · PyTorch · 2026</sub> —— 给一张猫脸照片，找回库里同一只猫；加新猫不用重新训练。
-- **[hobbing-ai-opt](https://github.com/424635328/hobbing-ai-opt)** <sub>Next.js · TypeScript · 2026</sub> —— 滚齿工艺参数优化：选算法、跑 Pareto、出工艺卡，全在浏览器里。
-- **[GL-FATA](https://github.com/424635328/GL-FATA)** <sub>MATLAB · 2026</sub> —— 给 Fata Morgana 加上混沌初始化、引导折射和 Lévy 飞行，CEC2022 见。
-- **[HHUCatAtlas](https://github.com/424635328/HHUCatAtlas)** <sub>微信小程序 · JavaScript · 2025</sub> —— 校园猫咪图鉴，扫码云吸猫。
-- **[omniApp](https://github.com/424635328/omniApp)** <sub>Kotlin · Jetpack Compose · 2026</sub> —— 能耗手记：峰谷电费、天气关联、月度预测。
+- **[FlappyBird3D_AI](https://github.com/424635328/FlappyBird3D_AI)** —— 3D 版 Flappy Bird，PPO 教会小鸟自己穿管子。  
+  <sub>Unity · C# · PPO · 2026</sub>
+- **[CatFace-Search](https://github.com/424635328/CatFace-Search)** —— 给一张猫脸照片，找回库里同一只猫；加新猫不用重新训练。  
+  <sub>Python · PyTorch · 2026</sub>
+- **[hobbing-ai-opt](https://github.com/424635328/hobbing-ai-opt)** —— 滚齿工艺参数优化：选算法、跑 Pareto、出工艺卡，全在浏览器里。  
+  <sub>Next.js · TypeScript · 2026</sub>
+- **[GL-FATA](https://github.com/424635328/GL-FATA)** —— 给 Fata Morgana 加上混沌初始化、引导折射和 Lévy 飞行，CEC2022 见。  
+  <sub>MATLAB · 2026</sub>
+- **[HHUCatAtlas](https://github.com/424635328/HHUCatAtlas)** —— 校园猫咪图鉴，扫码云吸猫。  
+  <sub>微信小程序 · JavaScript · 2025</sub>
+- **[omniApp](https://github.com/424635328/omniApp)** —— 能耗手记：峰谷电费、天气关联、月度预测。  
+  <sub>Kotlin · Jetpack Compose · 2026</sub>
 
 <sub>其余仓库见 [Repositories](https://github.com/424635328?tab=repositories)。</sub>
 
@@ -79,15 +85,15 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-    <img src="assets/divider-light.svg" width="100%" alt="">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/=2">
+    <img src="assets/=2" width="100%" alt="">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-    <img src="assets/footer-light.svg" width="100%" alt="Thanks for scrolling. Say hi in an issue.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/=2">
+    <img src="assets/=2" width="100%" alt="Thanks for scrolling. Say hi in an issue.">
   </picture>
 </p>
 
