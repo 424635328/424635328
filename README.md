@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=4">
-    <img src="assets/hero-light.svg?v=4" width="100%" alt="Tony — I build things that run.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-2.svg">
+    <img src="assets/hero-light-2.svg" width="100%" alt="Tony — I build things that run.">
   </picture>
 </p>
 
@@ -85,15 +85,15 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg?v=4">
-    <img src="assets/divider-light.svg?v=4" width="100%" alt="">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark-2.svg">
+    <img src="assets/divider-light-2.svg" width="100%" alt="">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg?v=4">
-    <img src="assets/footer-light.svg?v=4" width="100%" alt="Thanks for scrolling. Say hi in an issue.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark-2.svg">
+    <img src="assets/footer-light-2.svg" width="100%" alt="Thanks for scrolling. Say hi in an issue.">
   </picture>
 </p>
 
