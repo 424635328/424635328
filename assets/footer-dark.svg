@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" fill="none" role="img" aria-label="Thanks for scrolling">
+  <defs>
+    <linearGradient id="ftLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A3E635" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#A3E635" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#5EEAD4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ftText" x1="330" y1="60" x2="870" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#EAFEC5"/>
+      <stop offset="0.5" stop-color="#A3E635"/>
+      <stop offset="1" stop-color="#5EEAD4"/>
+      <animate attributeName="x1" values="300;520;300" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="700;900;700" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <filter id="ftGlow" x="-20%" y="-80%" width="140%" height="260%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+
+  <line x1="60" y1="26" x2="1140" y2="26" stroke="url(#ftLine)" stroke-width="1"/>
+  <circle cx="600" cy="26" r="2.6" fill="#A3E635">
+    <animate attributeName="r" values="2;4;2" dur="3.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="3.6s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="600" y="92" text-anchor="middle" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="700" fill="#A3E635" opacity="0.35" filter="url(#ftGlow)">Thanks for scrolling.</text>
+  <text x="600" y="92" text-anchor="middle" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="700" fill="url(#ftText)">Thanks for scrolling.</text>
+  <text x="600" y="122" text-anchor="middle" font-family="'JetBrains Mono', Consolas, Menlo, monospace" font-size="11.5" letter-spacing="3.2" fill="#7E9384">SAY HI IN AN ISSUE · 424635328</text>
+</svg>

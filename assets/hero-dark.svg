@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none" role="img" aria-label="Tony — I build things that run.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#08110C"/>
+      <stop offset="0.55" stop-color="#070D09"/>
+      <stop offset="1" stop-color="#0B1610"/>
+    </linearGradient>
+    <radialGradient id="auroraLime" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#84CC16" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#84CC16" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auroraMint" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameGrad" x1="60" y1="150" x2="380" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#EAFEC5"/>
+      <stop offset="0.5" stop-color="#A3E635"/>
+      <stop offset="1" stop-color="#5EEAD4"/>
+      <animate attributeName="x1" values="40;200;40" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="300;620;300" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="832" y1="62" x2="1068" y2="298" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A3E635" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#A3E635" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#5EEAD4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ruleGrad" x1="88" y1="308" x2="330" y2="308" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A3E635" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#A3E635" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="42"/>
+    </filter>
+    <filter id="glow" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame"><rect width="1200" height="360" rx="24"/></clipPath>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" stroke="#A3E635" stroke-opacity="0.055"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="360" fill="url(#bg)"/>
+    <rect width="1200" height="360" fill="url(#grid)"/>
+
+    <g filter="url(#blur)" opacity="0.75">
+      <ellipse cx="140" cy="40" rx="430" ry="190" fill="url(#auroraLime)">
+        <animateTransform attributeName="transform" type="translate" values="0 0; 34 -14; 0 0" dur="18s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="1010" cy="330" rx="380" ry="210" fill="url(#auroraMint)">
+        <animateTransform attributeName="transform" type="translate" values="-18 8; 0 0; -18 8" dur="22s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="640" cy="-40" rx="320" ry="150" fill="url(#auroraLime)">
+        <animateTransform attributeName="transform" type="translate" values="0 0; -26 12; 0 0" dur="15s" repeatCount="indefinite"/>
+      </ellipse>
+    </g>
+
+    <g fill="#D9F99D">
+      <circle cx="72" cy="46" r="1.4" opacity="0.5"><animate attributeName="opacity" values="0.15;0.75;0.15" dur="4.2s" repeatCount="indefinite"/></circle>
+      <circle cx="176" cy="312" r="1.1" opacity="0.4"><animate attributeName="opacity" values="0.1;0.65;0.1" dur="5.4s" begin="0.6s" repeatCount="indefinite"/></circle>
+      <circle cx="262" cy="76" r="1.2" opacity="0.55"><animate attributeName="opacity" values="0.15;0.8;0.15" dur="3.6s" begin="1.1s" repeatCount="indefinite"/></circle>
+      <circle cx="338" cy="252" r="1.6" opacity="0.4"><animate attributeName="opacity" values="0.1;0.6;0.1" dur="6s" begin="0.3s" repeatCount="indefinite"/></circle>
+      <circle cx="430" cy="52" r="1.1" opacity="0.45"><animate attributeName="opacity" values="0.12;0.7;0.12" dur="4.8s" begin="1.7s" repeatCount="indefinite"/></circle>
+      <circle cx="524" cy="300" r="1.3" opacity="0.35"><animate attributeName="opacity" values="0.08;0.55;0.08" dur="5.8s" begin="0.9s" repeatCount="indefinite"/></circle>
+      <circle cx="612" cy="92" r="1" opacity="0.5"><animate attributeName="opacity" values="0.15;0.7;0.15" dur="3.9s" begin="2s" repeatCount="indefinite"/></circle>
+      <circle cx="694" cy="330" r="1.2" opacity="0.4"><animate attributeName="opacity" values="0.1;0.6;0.1" dur="4.4s" begin="1.3s" repeatCount="indefinite"/></circle>
+      <circle cx="768" cy="62" r="1.5" opacity="0.45"><animate attributeName="opacity" values="0.12;0.72;0.12" dur="5.1s" begin="0.2s" repeatCount="indefinite"/></circle>
+      <circle cx="872" cy="316" r="1" opacity="0.4"><animate attributeName="opacity" values="0.1;0.62;0.1" dur="6.2s" begin="1.5s" repeatCount="indefinite"/></circle>
+      <circle cx="1092" cy="308" r="1.3" opacity="0.45"><animate attributeName="opacity" values="0.12;0.7;0.12" dur="4.6s" begin="0.7s" repeatCount="indefinite"/></circle>
+      <circle cx="1136" cy="96" r="1.1" opacity="0.4"><animate attributeName="opacity" values="0.1;0.6;0.1" dur="5.6s" begin="1.9s" repeatCount="indefinite"/></circle>
+      <circle cx="378" cy="148" r="1" opacity="0.35"><animate attributeName="opacity" values="0.08;0.5;0.08" dur="4.9s" begin="2.4s" repeatCount="indefinite"/></circle>
+      <circle cx="742" cy="206" r="0.9" opacity="0.3"><animate attributeName="opacity" values="0.06;0.45;0.06" dur="5.2s" begin="0.5s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <g>
+      <line x1="380" y1="180" x2="800" y2="180" stroke="#A3E635" stroke-opacity="0.16" stroke-dasharray="2 8"/>
+      <circle r="2.2" fill="#A3E635" filter="url(#glow)">
+        <animate attributeName="cx" values="380;800" dur="5.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.86;1" dur="5.6s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <g transform="translate(940 180)">
+      <circle r="150" fill="url(#auroraLime)" opacity="0.26"/>
+      <circle r="132" stroke="#A3E635" stroke-opacity="0.13" stroke-width="1"/>
+      <circle r="132" stroke="#A3E635" stroke-opacity="0.28" stroke-dasharray="1 9" stroke-width="1.2"/>
+      <circle r="132" stroke="url(#ringGrad)" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="224 605">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="30s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="104" stroke="#5EEAD4" stroke-opacity="0.42" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="128 526">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="21s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="76" stroke="#A3E635" stroke-opacity="0.62" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="42 436">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="13s" repeatCount="indefinite"/>
+      </circle>
+      <g stroke="#A3E635" stroke-opacity="0.45" stroke-width="1.2">
+        <line x1="0" y1="-138" x2="0" y2="-126"/>
+        <line x1="0" y1="126" x2="0" y2="138"/>
+        <line x1="-138" y1="0" x2="-126" y2="0"/>
+        <line x1="126" y1="0" x2="138" y2="0"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="48s" repeatCount="indefinite"/>
+        <line x1="0" y1="0" x2="132" y2="0" stroke="#A3E635" stroke-opacity="0.16" stroke-width="1"/>
+        <circle cx="132" cy="0" r="1.6" fill="#A3E635" opacity="0.7"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="70s" repeatCount="indefinite"/>
+        <circle r="34" stroke="#A3E635" stroke-opacity="0.55" stroke-width="1"/>
+        <g stroke="#A3E635" stroke-opacity="0.35" stroke-width="1">
+          <path d="M0 -34V34"/><path d="M-34 0H34"/>
+          <path d="M-24 -24L24 24"/><path d="M24 -24L-24 24"/>
+        </g>
+        <circle r="3.4" fill="#D9F99D" filter="url(#glow)"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+        <circle cx="132" cy="0" r="2.8" fill="#D9F99D" filter="url(#glow)"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="12s" repeatCount="indefinite"/>
+        <circle cx="104" cy="0" r="2.2" fill="#5EEAD4"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7.5s" repeatCount="indefinite"/>
+        <circle cx="76" cy="0" r="1.8" fill="#A3E635"/>
+      </g>
+    </g>
+
+    <g font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif">
+      <g>
+        <circle cx="92" cy="86" r="3.2" fill="#A3E635" filter="url(#glow)"/>
+        <circle cx="92" cy="86" r="7" fill="none" stroke="#A3E635" stroke-opacity="0.5">
+          <animate attributeName="r" values="5;11;5" dur="3.2s" repeatCount="indefinite"/>
+          <animate attributeName="stroke-opacity" values="0.55;0;0.55" dur="3.2s" repeatCount="indefinite"/>
+        </circle>
+        <text x="108" y="91" font-size="12.5" letter-spacing="3.4" fill="#7E9384" font-family="'JetBrains Mono', Consolas, Menlo, monospace">PROFILE / 2026</text>
+      </g>
+
+      <text x="86" y="192" font-size="100" font-weight="800" letter-spacing="6" fill="url(#nameGrad)">TONY</text>
+
+      <text x="92" y="226" font-size="17" letter-spacing="2.6" fill="#8B9F90" font-family="'JetBrains Mono', Consolas, Menlo, monospace">@424635328</text>
+
+      <text x="88" y="284" font-size="31" font-weight="600" fill="#EFF6E6">I build things that run.</text>
+
+      <line x1="88" y1="308" x2="330" y2="308" stroke="url(#ruleGrad)" stroke-width="2"/>
+      <circle cx="92" cy="308" r="2.4" fill="#A3E635">
+        <animate attributeName="cx" values="92;326;92" dur="7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="7s" repeatCount="indefinite"/>
+      </circle>
+
+      <text x="88" y="334" font-size="10.5" letter-spacing="3.2" fill="#667A6B" font-family="'JetBrains Mono', Consolas, Menlo, monospace">THEN I MAKE THEM RUN BETTER.</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="359" rx="24" stroke="#A3E635" stroke-opacity="0.16"/>
+</svg>
