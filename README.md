@@ -80,6 +80,14 @@
   </picture>
 </p>
 
+## 04 — Off the Clock
+
+<p align="center">
+  <img src="assets/aero-pelican.svg" width="80%" alt="AERO-PELICAN MK.IV — 一只骑着概念单车的鹈鹕，纯 SVG 动画" />
+</p>
+
+<p align="center"><sub>AERO-PELICAN MK.IV：下班后的风洞测试。一只鹈鹕，一台概念单车，一条不会停的赛道。</sub></p>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark-2.svg">

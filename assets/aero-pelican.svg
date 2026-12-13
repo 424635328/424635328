@@ -1,0 +1,633 @@
+<svg id="aero-pelican-svg" xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" shape-rendering="geometricPrecision">
+        <defs>
+          <!-- 主舞台圆角裁剪 -->
+          <clipPath id="stage-clip">
+            <rect x="0" y="0" width="800" height="600" rx="16" />
+          </clipPath>
+
+          <!-- 护目镜高光扫光裁剪 -->
+          <clipPath id="visor-clip">
+            <path d="M409 128 L446 132 C450 137 447 145 438 147 L406 144 C403 138 404 132 409 128 Z" />
+          </clipPath>
+
+          <!-- 深空黑曜石背景渐变 -->
+          <linearGradient id="bg-sky" x1="0" y1="0" x2="0.2" y2="1">
+            <stop offset="0%" stop-color="#050811" />
+            <stop offset="55%" stop-color="#0B1120" />
+            <stop offset="100%" stop-color="#131D36" />
+          </linearGradient>
+
+          <!-- 轨道路面镜面渐变 -->
+          <linearGradient id="track-grad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#090D18" />
+            <stop offset="100%" stop-color="#04060B" />
+          </linearGradient>
+
+          <!-- 轨道地平线泛光 -->
+          <linearGradient id="horizon-glow" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#00E5FF" stop-opacity="0" />
+            <stop offset="35%" stop-color="#00E5FF" stop-opacity="0.7" />
+            <stop offset="65%" stop-color="#FF3B5C" stop-opacity="0.75" />
+            <stop offset="100%" stop-color="#FF3B5C" stop-opacity="0" />
+          </linearGradient>
+
+          <!-- 未来感天体光球渐变 -->
+          <linearGradient id="orb-grad" x1="0.2" y1="0" x2="0.8" y2="1">
+            <stop offset="0%" stop-color="#FF3B5C" />
+            <stop offset="48%" stop-color="#8B5CF6" />
+            <stop offset="100%" stop-color="#00E5FF" />
+          </linearGradient>
+
+          <!-- 天体环境大气散射 -->
+          <radialGradient id="orb-halo" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.32" />
+            <stop offset="60%" stop-color="#00E5FF" stop-opacity="0.08" />
+            <stop offset="100%" stop-color="#00E5FF" stop-opacity="0" />
+          </radialGradient>
+
+          <!-- 激光大灯光束 -->
+          <linearGradient id="headlight-cone" x1="0" y1="0.5" x2="1" y2="0.5">
+            <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.48" />
+            <stop offset="45%" stop-color="#38BDF8" stop-opacity="0.16" />
+            <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+          </linearGradient>
+
+          <!-- 尾灯曳光渐变 -->
+          <linearGradient id="taillight-trail" x1="1" y1="0.5" x2="0" y2="0.5">
+            <stop offset="0%" stop-color="#FF3B5C" stop-opacity="0.9" />
+            <stop offset="100%" stop-color="#FF3B5C" stop-opacity="0" />
+          </linearGradient>
+
+          <!-- 碳纤维车架高光材质 -->
+          <linearGradient id="carbon-frame" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#334155" />
+            <stop offset="45%" stop-color="#1E293B" />
+            <stop offset="100%" stop-color="#0F172A" />
+          </linearGradient>
+
+          <!-- 陶瓷白羽毛立体质感 -->
+          <linearGradient id="ceramic-white" x1="0.2" y1="0" x2="0.8" y2="1">
+            <stop offset="0%" stop-color="#FFFFFF" />
+            <stop offset="68%" stop-color="#E8EFF7" />
+            <stop offset="100%" stop-color="#B8C7DC" />
+          </linearGradient>
+
+          <!-- 护目镜虹彩镀膜 -->
+          <linearGradient id="visor-irid" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#00E5FF" />
+            <stop offset="50%" stop-color="#6366F1" />
+            <stop offset="100%" stop-color="#FF3B5C" />
+          </linearGradient>
+
+          <!-- 上喙激光珊瑚渐变 -->
+          <linearGradient id="aero-beak" x1="0" y1="0" x2="1" y2="0.15">
+            <stop offset="0%" stop-color="#FFB703" />
+            <stop offset="65%" stop-color="#FF6B35" />
+            <stop offset="100%" stop-color="#FF3B5C" />
+          </linearGradient>
+
+          <!-- 喉囊雕塑渐变 -->
+          <linearGradient id="aero-pouch" x1="0.2" y1="0" x2="0.7" y2="1">
+            <stop offset="0%" stop-color="#FF8C42" />
+            <stop offset="55%" stop-color="#FF4757" />
+            <stop offset="100%" stop-color="#C81D4E" />
+          </linearGradient>
+
+          <!-- 霓虹全息披风尾带 -->
+          <linearGradient id="holo-ribbon-cyan" x1="1" y1="0" x2="0" y2="0">
+            <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.95" />
+            <stop offset="100%" stop-color="#00E5FF" stop-opacity="0" />
+          </linearGradient>
+          <linearGradient id="holo-ribbon-coral" x1="1" y1="0" x2="0" y2="0">
+            <stop offset="0%" stop-color="#FF3B5C" stop-opacity="0.9" />
+            <stop offset="100%" stop-color="#FF3B5C" stop-opacity="0" />
+          </linearGradient>
+
+          <!-- 精密建筑网格纹理 -->
+          <pattern id="tech-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+            <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38BDF8" stroke-width="0.6" opacity="0.065" />
+          </pattern>
+
+          <!-- 可复用：三刀碳纤维气动悬浮轮 -->
+          <g id="aero-wheel">
+            <!-- 三片空气动力学流线碳纤维刀片 -->
+            <g>
+              <path d="M0 -13 C12 -22 18 -40 12 -59 L-4 -59 C-1 -40 -5 -24 -10 -12 Z" fill="#1E293B" stroke="#475569" stroke-width="1" />
+              <path d="M5 -16 C11 -26 13 -41 8 -57" fill="none" stroke="#64748B" stroke-width="1.2" stroke-linecap="round" />
+
+              <g transform="rotate(120)">
+                <path d="M0 -13 C12 -22 18 -40 12 -59 L-4 -59 C-1 -40 -5 -24 -10 -12 Z" fill="#1E293B" stroke="#475569" stroke-width="1" />
+                <path d="M5 -16 C11 -26 13 -41 8 -57" fill="none" stroke="#64748B" stroke-width="1.2" stroke-linecap="round" />
+              </g>
+              <g transform="rotate(240)">
+                <path d="M0 -13 C12 -22 18 -40 12 -59 L-4 -59 C-1 -40 -5 -24 -10 -12 Z" fill="#1E293B" stroke="#475569" stroke-width="1" />
+                <path d="M5 -16 C11 -26 13 -41 8 -57" fill="none" stroke="#64748B" stroke-width="1.2" stroke-linecap="round" />
+              </g>
+              <!-- 气动叶片指示脉冲节点 -->
+              <circle cx="4" cy="-52" r="2.6" fill="#00E5FF" />
+              <circle cx="4" cy="-52" r="2.6" fill="#FF3B5C" transform="rotate(120)" />
+              <circle cx="4" cy="-52" r="2.6" fill="#00E5FF" transform="rotate(240)" />
+            </g>
+
+            <!-- 哑光碳纤维深框刀圈与外胎 -->
+            <circle cx="0" cy="0" r="71.5" fill="none" stroke="#090C14" stroke-width="7" />
+            <circle cx="0" cy="0" r="61.5" fill="none" stroke="#161E2E" stroke-width="10" />
+            <!-- 轮圈边缘发光灯带（双层无滤镜60fps炫光） -->
+            <circle cx="0" cy="0" r="66.5" fill="none" stroke="#00E5FF" stroke-width="4.5" opacity="0.22" />
+            <circle cx="0" cy="0" r="66.5" fill="none" stroke="#00E5FF" stroke-width="1.6" />
+            <!-- 轮圈断续动态刻线增强视觉转速 -->
+            <circle cx="0" cy="0" r="56.5" fill="none" stroke="#FF3B5C" stroke-width="1.8" stroke-dasharray="16 102" stroke-linecap="round" />
+
+            <!-- 中空磁悬浮感轴心环 -->
+            <circle cx="0" cy="0" r="12.5" fill="none" stroke="#00E5FF" stroke-width="4" opacity="0.25" />
+            <circle cx="0" cy="0" r="12.5" fill="none" stroke="#00E5FF" stroke-width="1.8" />
+          </g>
+
+          <!-- 远景未来建筑剪影瓦片 (800px无缝) -->
+          <g id="skyline-tile">
+            <path d="
+              M0 480 L0 365 L44 335 L44 480
+              M62 480 L62 290 L98 290 L114 320 L114 480
+              M145 480 L165 235 L195 235 L215 480
+              M250 480 L250 345 L320 345 L320 480
+              M350 480 L368 270 L404 250 L420 270 L420 480
+              M460 480 L460 325 L535 300 L535 480
+              M575 480 L592 210 L622 210 L638 480
+              M675 480 L675 350 L748 350 L768 380 L768 480"
+              fill="#0E1526" />
+            <!-- 极简大楼发光竖向光缝 -->
+            <g stroke-linecap="round" opacity="0.65">
+              <line x1="78" y1="305" x2="78" y2="395" stroke="#00E5FF" stroke-width="1.5" />
+              <line x1="180" y1="248" x2="180" y2="360" stroke="#FF3B5C" stroke-width="1.5" />
+              <line x1="392" y1="265" x2="392" y2="380" stroke="#00E5FF" stroke-width="1.5" />
+              <line x1="607" y1="224" x2="607" y2="340" stroke="#00E5FF" stroke-width="1.5" />
+              <line x1="615" y1="224" x2="615" y2="290" stroke="#8B5CF6" stroke-width="1.5" />
+            </g>
+          </g>
+
+          <!-- 中景高架轨道斜切光门瓦片 (800px无缝) -->
+          <g id="gate-tile">
+            <!-- 光门 1 -->
+            <g transform="translate(140, 0)">
+              <polygon points="0,480 28,270 46,270 18,480" fill="#17223B" />
+              <line x1="34" y1="278" x2="12" y2="472" stroke="#00E5FF" stroke-width="2" opacity="0.55" />
+              <line x1="34" y1="278" x2="12" y2="472" stroke="#00E5FF" stroke-width="6" opacity="0.12" />
+            </g>
+            <!-- 光门 2 -->
+            <g transform="translate(540, 0)">
+              <polygon points="0,480 28,270 46,270 18,480" fill="#17223B" />
+              <line x1="34" y1="278" x2="12" y2="472" stroke="#FF3B5C" stroke-width="2" opacity="0.5" />
+              <line x1="34" y1="278" x2="12" y2="472" stroke="#FF3B5C" stroke-width="6" opacity="0.12" />
+            </g>
+          </g>
+        </defs>
+
+        <!-- ==================== 主渲染舞台 ==================== -->
+        <g clip-path="url(#stage-clip)">
+          <!-- 1. 深空与科技建筑网格 -->
+          <rect x="0" y="0" width="800" height="480" fill="url(#bg-sky)" />
+          <rect x="0" y="0" width="800" height="480" fill="url(#tech-grid)" />
+
+          <!-- 2. 未来感天体星环 -->
+          <g transform="translate(615, 168)">
+            <circle cx="0" cy="0" r="145" fill="url(#orb-halo)" />
+            <!-- 慢速反向旋转精密轨道环 -->
+            <g>
+              <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="36s" repeatCount="indefinite" />
+              <circle cx="0" cy="0" r="96" fill="none" stroke="#00E5FF" stroke-width="1" stroke-dasharray="40 18 8 18" opacity="0.38" />
+            </g>
+            <g>
+              <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="28s" repeatCount="indefinite" />
+              <circle cx="0" cy="0" r="82" fill="none" stroke="#FF3B5C" stroke-width="1" stroke-dasharray="14 26" opacity="0.35" />
+            </g>
+            <!-- 星球本体 -->
+            <circle cx="0" cy="0" r="64" fill="url(#orb-grad)" opacity="0.92" />
+            <!-- 星球极简科技高光切月 -->
+            <path d="M-46 -26 A64 64 0 0 1 48 -24 A70 70 0 0 0 -46 -26 Z" fill="#FFFFFF" opacity="0.18" />
+          </g>
+
+          <!-- 3. 远景高楼天际线（15s 慢速视差） -->
+          <g>
+            <animateTransform attributeName="transform" type="translate" from="0 0" to="-800 0" dur="15s" repeatCount="indefinite" />
+            <use href="#skyline-tile" x="0" y="0" />
+            <use href="#skyline-tile" x="800" y="0" />
+          </g>
+
+          <!-- 4. 中景斜切建筑光门（3.6s 中高速视差） -->
+          <g>
+            <animateTransform attributeName="transform" type="translate" from="0 0" to="-800 0" dur="3.6s" repeatCount="indefinite" />
+            <use href="#gate-tile" x="0" y="0" />
+            <use href="#gate-tile" x="800" y="0" />
+          </g>
+
+          <!-- 5. 镜面玻璃碳纤维赛道 -->
+          <rect x="0" y="480" width="800" height="120" fill="url(#track-grad)" />
+          <!-- 发光地平分界线 -->
+          <line x1="0" y1="480" x2="800" y2="480" stroke="url(#horizon-glow)" stroke-width="2.5" />
+
+          <!-- 镜面赛道上的动态倒影光晕（紧贴车轮与尾灯下方） -->
+          <g opacity="0.32">
+            <!-- 后轮青色光晕倒影 -->
+            <ellipse cx="255" cy="492" rx="58" ry="6" fill="#00E5FF">
+              <animate attributeName="rx" values="58;53;58" dur="0.6s" repeatCount="indefinite" />
+            </ellipse>
+            <!-- 前轮青色光晕倒影 -->
+            <ellipse cx="525" cy="492" rx="58" ry="6" fill="#00E5FF">
+              <animate attributeName="rx" values="58;53;58" dur="0.6s" repeatCount="indefinite" />
+            </ellipse>
+            <!-- 激光大灯地面散射倒影 -->
+            <ellipse cx="690" cy="498" rx="95" ry="7" fill="#38BDF8" opacity="0.4" />
+          </g>
+
+          <!-- 赛道高速激光标线（0.11s 极速循环） -->
+          <line x1="0" y1="538" x2="900" y2="538" stroke="#00E5FF" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="48 52" opacity="0.72">
+            <animate attributeName="stroke-dashoffset" from="0" to="100" dur="0.11s" repeatCount="indefinite" />
+          </line>
+          <line x1="0" y1="566" x2="900" y2="566" stroke="#334155" stroke-width="2" stroke-dasharray="18 142" opacity="0.8">
+            <animate attributeName="stroke-dashoffset" from="0" to="160" dur="0.18s" repeatCount="indefinite" />
+          </line>
+
+          <!-- 车底核心投影 -->
+          <ellipse cx="390" cy="482" rx="188" ry="6" fill="#020408" opacity="0.88" />
+
+          <!-- ==================== 远侧肢体层 ==================== -->
+          <g id="far-side-aero">
+            <!-- 远侧前探翅膀（抓握远侧把套 (466, 251)） -->
+            <g>
+              <animateTransform attributeName="transform" type="rotate" values="0 466 251; 1.15 466 251; 0 466 251" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="0.6s" repeatCount="indefinite" />
+              <path d="M374 224 C406 234 436 244 464 247 C470 248 470 254 463 255 C436 254 406 248 374 240 Z" fill="#94A3B8" />
+            </g>
+
+            <!-- 远侧机械感橘红腿（12帧 IK 路径，反相180度） -->
+            <path fill="none" stroke="#C2410C" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+              <animate attributeName="d" dur="1.2s" repeatCount="indefinite" values="
+                M 338 282 L 405.6 338.3 L 347 404;
+                M 338 282 L 412.6 328.7 L 350.5 391;
+                M 338 282 L 419.1 316.3 L 360 381.5;
+                M 338 282 L 422.8 305.5 L 373 378;
+                M 338 282 L 423.7 302 L 386 381.5;
+                M 338 282 L 422.3 307.2 L 395.5 391;
+                M 338 282 L 418.2 318.1 L 399 404;
+                M 338 282 L 411.5 330.5 L 395.5 417;
+                M 338 282 L 403.9 340.3 L 386 426.5;
+                M 338 282 L 398.6 345.8 L 373 430;
+                M 338 282 L 397.5 346.9 L 360 426.5;
+                M 338 282 L 400.1 344.3 L 350.5 417;
+                M 338 282 L 405.6 338.3 L 347 404
+              " />
+            </path>
+            <!-- 远侧机能腿甲/羽袖 -->
+            <path fill="none" stroke="#64748B" stroke-width="14.5" stroke-linecap="round">
+              <animate attributeName="d" dur="1.2s" repeatCount="indefinite" values="
+                M 338 282 L 375.2 313;
+                M 338 282 L 379 307.7;
+                M 338 282 L 382.6 300.9;
+                M 338 282 L 384.6 294.9;
+                M 338 282 L 385.1 293;
+                M 338 282 L 384.4 295.9;
+                M 338 282 L 382.1 301.9;
+                M 338 282 L 378.4 308.7;
+                M 338 282 L 374.2 314.1;
+                M 338 282 L 371.3 317.1;
+                M 338 282 L 370.7 317.7;
+                M 338 282 L 372.2 316.3;
+                M 338 282 L 375.2 313
+              " />
+            </path>
+
+            <!-- 远侧碳纤维曲柄与卡锁式竞速脚踏 -->
+            <g>
+              <animateTransform attributeName="transform" type="rotate" from="0 375 410" to="360 375 410" dur="1.2s" repeatCount="indefinite" />
+              <line x1="375" y1="410" x2="349" y2="410" stroke="#475569" stroke-width="5.5" stroke-linecap="round" />
+              <g transform="translate(349, 410)">
+                <g>
+                  <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="-360 0 0" dur="1.2s" repeatCount="indefinite" />
+                  <circle cx="-2" cy="-6" r="3.8" fill="#C2410C" />
+                  <path d="M-7 -7 L2 -7 L18 -3 C20 -3 20 -1 16 -1 L-9 -1 C-11 -1 -11 -5 -7 -7 Z" fill="#C2410C" />
+                  <rect x="-12" y="-3" width="24" height="5" rx="2" fill="#0F172A" stroke="#475569" stroke-width="1" />
+                </g>
+              </g>
+            </g>
+          </g>
+
+          <!-- ==================== 概念级碳纤维超跑单车层 ==================== -->
+          <g id="superbike-layer">
+            <!-- 后轮 -->
+            <g transform="translate(255, 405)">
+              <g>
+                <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="0.6s" repeatCount="indefinite" />
+                <use href="#aero-wheel" />
+              </g>
+            </g>
+            <!-- 前轮 -->
+            <g transform="translate(525, 405)">
+              <g>
+                <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="0.6s" repeatCount="indefinite" />
+                <use href="#aero-wheel" />
+              </g>
+            </g>
+
+            <!-- 车架组（微幅弹性响应） -->
+            <g>
+              <animateTransform attributeName="transform" type="translate" values="0 0; 0 -0.8; 0 0" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="0.6s" repeatCount="indefinite" />
+
+              <!-- 激光大灯光束（从车把前端破风口射出） -->
+              <polygon points="510,256 800,196 800,326" fill="url(#headlight-cone)" />
+              <line x1="510" y1="256" x2="795" y2="235" stroke="#00E5FF" stroke-width="1.2" opacity="0.45" />
+
+              <!-- 坐垫下方集成式尾灯与高速红色光尾迹 -->
+              <rect x="170" y="286" width="134" height="3" rx="1.5" fill="url(#taillight-trail)" />
+              <rect x="300" y="285" width="8" height="4.5" rx="1.5" fill="#FF3B5C" />
+
+              <!-- 碳纤维飞轮与发光电驱皮带传动画 -->
+              <circle cx="255" cy="405" r="12" fill="#0F172A" stroke="#00E5FF" stroke-width="1.5" />
+              <path d="M255 393 L375 388 A22 22 0 0 1 375 432 L255 417 A12 12 0 0 1 255 393 Z" fill="none" stroke="#1E293B" stroke-width="4" />
+              <path d="M255 393 L375 388 A22 22 0 0 1 375 432 L255 417 A12 12 0 0 1 255 393 Z" fill="none" stroke="#00E5FF" stroke-width="1.8" stroke-dasharray="6 8" stroke-linecap="round" opacity="0.85">
+                <animate attributeName="stroke-dashoffset" from="0" to="-14" dur="0.1s" repeatCount="indefinite" />
+              </path>
+
+              <!-- 气动封闭式碳纤维大牙盘 -->
+              <g transform="translate(375, 410)">
+                <g>
+                  <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="1.2s" repeatCount="indefinite" />
+                  <circle cx="0" cy="0" r="23" fill="#0F172A" stroke="#334155" stroke-width="2" />
+                  <circle cx="0" cy="0" r="18" fill="none" stroke="#00E5FF" stroke-width="1.2" stroke-dasharray="12 8" opacity="0.8" />
+                  <line x1="-14" y1="0" x2="14" y2="0" stroke="#475569" stroke-width="2.5" />
+                  <line x1="0" y1="-14" x2="0" y2="14" stroke="#475569" stroke-width="2.5" />
+                  <circle cx="0" cy="0" r="6.5" fill="#FF3B5C" />
+                </g>
+              </g>
+
+              <!-- 远侧竞速把套 -->
+              <path d="M476 266 L496 258 L466 251" fill="none" stroke="#334155" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+
+              <!-- 一体成型雕塑感碳纤维破风车架 -->
+              <!-- 下管与头管粗壮三角形切片 -->
+              <polygon points="370,412 383,404 491,308 485,268 468,268 474,306" fill="url(#carbon-frame)" />
+              <!-- 破风座管刀片 -->
+              <polygon points="368,412 380,407 341,301 329,305" fill="#1E293B" />
+              <!-- 水平锋利上管 -->
+              <polygon points="330,300 478,267 480,278 333,310" fill="#1E293B" />
+              <!-- 后下叉与纤细气动后上叉 -->
+              <polygon points="255,402 375,405 375,414 255,408" fill="#1E293B" />
+              <line x1="255" y1="405" x2="338" y2="306" stroke="#334155" stroke-width="4.5" stroke-linecap="round" />
+              <!-- 前气动宽刀片前叉（外挂中空前轴） -->
+              <polygon points="476,306 490,308 530,403 521,406" fill="url(#carbon-frame)" />
+
+              <!-- 车架几何锋利棱线高光 + 霓虹科技饰条 -->
+              <line x1="333" y1="302" x2="478" y2="270" stroke="#94A3B8" stroke-width="1.5" opacity="0.65" />
+              <line x1="383" y1="400" x2="484" y2="309" stroke="#00E5FF" stroke-width="1.8" opacity="0.85" />
+              <line x1="487" y1="312" x2="526" y2="402" stroke="#00E5FF" stroke-width="1.5" opacity="0.7" />
+              <line x1="268" y1="405" x2="365" y2="408" stroke="#FF3B5C" stroke-width="1.5" opacity="0.8" />
+
+              <!-- 气动一体式坐杆与超薄碳纤维坐垫 -->
+              <polygon points="330,303 340,303 333,284 324,284" fill="#334155" />
+              <path d="M303 283 L348 279 L345 285 L307 288 Z" fill="#0F172A" stroke="#64748B" stroke-width="1" />
+
+              <!-- 一体成型气动竞速车把与前置头灯模块（可点击触发声呐脉冲） -->
+              <g id="cockpit-ping" style="cursor:pointer;">
+                <!-- 一体式把立前探臂与空气动力学把横 -->
+                <path d="M474 271 L510 256 L494 258 L460 256" fill="none" stroke="#334155" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+                <line x1="474" y1="271" x2="510" y2="256" stroke="#94A3B8" stroke-width="1.4" />
+                <!-- 高抓地力防滑把套 -->
+                <line x1="471" y1="256.5" x2="454" y2="256" stroke="#0F172A" stroke-width="8.5" stroke-linecap="round" />
+                <line x1="470" y1="256.5" x2="455" y2="256" stroke="#00E5FF" stroke-width="1.6" stroke-dasharray="3 3" opacity="0.8" />
+                <!-- 前探头灯发光镜片 -->
+                <circle cx="510" cy="256" r="3.5" fill="#FFFFFF" />
+                <circle cx="510" cy="256" r="6" fill="#00E5FF" opacity="0.35" />
+
+                <!-- 点击车头触发的纯 SVG SMIL 声呐光波脉冲 -->
+                <circle cx="496" cy="257" r="6" fill="none" stroke="#00E5FF" stroke-width="2.5" opacity="0">
+                  <animate attributeName="r" values="6;76" dur="0.7s" begin="cockpit-ping.click" />
+                  <animate attributeName="opacity" values="0.95;0" dur="0.7s" begin="cockpit-ping.click" />
+                </circle>
+                <circle cx="496" cy="257" r="6" fill="none" stroke="#FF3B5C" stroke-width="2" opacity="0">
+                  <animate attributeName="r" values="6;54" dur="0.55s" begin="cockpit-ping.click" />
+                  <animate attributeName="opacity" values="0.85;0" dur="0.55s" begin="cockpit-ping.click" />
+                </circle>
+                <circle cx="485" cy="258" r="24" fill="transparent" />
+              </g>
+            </g>
+          </g>
+
+          <!-- ==================== 主角：未来感气动鹈鹕 ==================== -->
+          <g id="aero-pelican-body">
+            <!-- 身体随踩踏频率微倾律动 -->
+            <animateTransform attributeName="transform" type="translate" values="0 0; 0 -2.1; 0 0" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="0.6s" repeatCount="indefinite" />
+
+            <!-- 全息霓虹流动气动飘带（替代传统布围巾） -->
+            <g>
+              <path fill="url(#holo-ribbon-cyan)">
+                <animate attributeName="d" dur="0.75s" repeatCount="indefinite" values="
+                  M 366 184 C 318 170, 272 198, 218 182 C 266 206, 316 186, 366 196 Z;
+                  M 366 184 C 316 198, 270 166, 214 190 C 268 182, 314 208, 366 196 Z;
+                  M 366 184 C 318 170, 272 198, 218 182 C 266 206, 316 186, 366 196 Z
+                " />
+              </path>
+              <path fill="url(#holo-ribbon-coral)">
+                <animate attributeName="d" dur="0.64s" repeatCount="indefinite" values="
+                  M 368 190 C 324 208, 286 186, 236 206 C 284 198, 324 220, 368 202 Z;
+                  M 368 190 C 322 184, 284 212, 232 194 C 282 218, 324 198, 368 202 Z;
+                  M 368 190 C 324 208, 286 186, 236 206 C 284 198, 324 220, 368 202 Z
+                " />
+              </path>
+            </g>
+
+            <!-- 雕塑感流体羽毛体块：战斗机尾翼型尾羽 + 前倾胸腔 + S型流线颈部 -->
+            <path d="
+              M 326 284
+              C 305 284, 292 276, 280 268
+              L 240 264 L 264 252 L 228 242 L 268 236 L 254 226
+              C 288 224, 326 216, 354 196
+              C 368 176, 375 152, 386 134
+              C 398 118, 424 118, 438 134
+              C 444 142, 438 156, 422 162
+              C 406 170, 400 186, 404 208
+              C 412 240, 384 282, 326 284 Z"
+              fill="url(#ceramic-white)" />
+
+            <!-- 尾羽与肩背建筑感几何分面线 -->
+            <path d="M270 242 L322 230 M276 254 L318 246" stroke="#94A3B8" stroke-width="1.6" stroke-linecap="round" />
+
+            <!-- 机能碳纤维护颈圈与电子灯条 -->
+            <path d="M362 182 Q384 192 405 184 L407 196 Q384 204 358 194 Z" fill="#0F172A" />
+            <path d="M362 186 Q384 195 406 188" fill="none" stroke="#00E5FF" stroke-width="2" stroke-linecap="round" />
+
+            <!-- 标志性大喉囊（激光珊瑚红雕塑体，带延迟微幅形变） -->
+            <g transform="translate(490, 160)">
+              <g>
+                <animateTransform attributeName="transform" type="scale" values="1 1; 1 1.04; 1 0.985; 1 1" keyTimes="0; 0.35; 0.72; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1" dur="0.6s" repeatCount="indefinite" />
+                <g transform="translate(-490, -160)">
+                  <path d="M416 154 C424 206 502 220 578 164 L436 146 Z" fill="url(#aero-pouch)" />
+                  <!-- 参数化结构肋线 -->
+                  <path d="M432 166 C452 196 504 202 552 172" fill="none" stroke="#FFD166" stroke-width="1.5" stroke-linecap="round" opacity="0.55" />
+                  <path d="M448 160 C468 182 508 186 544 168" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-linecap="round" opacity="0.3" />
+                </g>
+              </g>
+            </g>
+
+            <!-- 协和式超音速锋利上喙 -->
+            <path d="M438 132 L580 156 C588 158 588 167 580 169 L572 164 L432 146 C428 140 431 134 438 132 Z" fill="url(#aero-beak)" />
+            <path d="M444 134 L575 157" fill="none" stroke="#FFF3B0" stroke-width="1.8" stroke-linecap="round" opacity="0.8" />
+            <path d="M434 146 Q506 156 577 164" fill="none" stroke="#9D174D" stroke-width="1.6" stroke-linecap="round" />
+
+            <!-- 计时赛水滴形破风头盔 (TT Aero Helmet) -->
+            <g>
+              <!-- 哑光黑炭底壳 -->
+              <path d="M388 135 C394 114 422 108 442 132 L388 135 Z" fill="#0F172A" />
+              <!-- 陶瓷白流线气动外罩，向后拉出锋利破风尾翼 -->
+              <path d="M350 130 C372 110 416 106 443 132 C422 128 398 128 350 130 Z" fill="#F8FAFC" />
+              <!-- 头盔两侧电光青导流风道灯条 -->
+              <path d="M366 126 Q400 116 432 127" fill="none" stroke="#00E5FF" stroke-width="2.2" stroke-linecap="round" />
+              <!-- 尾部微红安全警示灯 -->
+              <circle cx="354" cy="129" r="2.2" fill="#FF3B5C" />
+            </g>
+
+            <!-- 虹彩流光智能护目镜（含周期性镜面扫光！） -->
+            <g>
+              <path d="M409 128 L446 132 C450 137 447 145 438 147 L406 144 C403 138 404 132 409 128 Z" fill="url(#visor-irid)" stroke="#0F172A" stroke-width="1.4" />
+              <!-- 扫光反射条 -->
+              <g clip-path="url(#visor-clip)">
+                <g>
+                  <animateTransform attributeName="transform" type="translate" values="-40 0; 65 0; 65 0" keyTimes="0; 0.32; 1" dur="2.6s" repeatCount="indefinite" />
+                  <polygon points="392,124 404,124 396,152 384,152" fill="#FFFFFF" opacity="0.65" />
+                </g>
+              </g>
+            </g>
+          </g>
+
+          <!-- ==================== 近侧前景层 ==================== -->
+          <!-- 近侧破风手臂（以把套 (460, 256) 为轴稳固抓握并随肩部联动） -->
+          <g>
+            <animateTransform attributeName="transform" type="rotate" values="0 460 256; 1.15 460 256; 0 460 256" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="0.6s" repeatCount="indefinite" />
+            <path d="M340 220 C314 230 304 252 326 260 C360 272 408 266 456 262 C466 260 468 252 460 249 C442 246 404 248 382 232 C372 218 356 214 340 220 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4" />
+            <!-- 气动翼面切面阴影与碳纤维手套袖口 -->
+            <path d="M316 248 C328 259 354 261 378 254 C356 250 334 242 324 230 C316 236 314 243 316 248 Z" fill="#DCE5F2" />
+            <path d="M446 250 L460 250 C467 251 467 259 460 261 L446 262 Z" fill="#0F172A" />
+            <line x1="447" y1="250" x2="447" y2="262" stroke="#00E5FF" stroke-width="1.8" />
+          </g>
+
+          <!-- 近侧机械感橘红腿与气动锁鞋（k=0 开始，与近侧曲柄完美咬合） -->
+          <g id="near-leg-aero">
+            <path fill="none" stroke="#FF6B35" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round">
+              <animate attributeName="d" dur="1.2s" repeatCount="indefinite" values="
+                M 338 282 L 418.2 318.1 L 399 404;
+                M 338 282 L 411.5 330.5 L 395.5 417;
+                M 338 282 L 403.9 340.3 L 386 426.5;
+                M 338 282 L 398.6 345.8 L 373 430;
+                M 338 282 L 397.5 346.9 L 360 426.5;
+                M 338 282 L 400.1 344.3 L 350.5 417;
+                M 338 282 L 405.6 338.3 L 347 404;
+                M 338 282 L 412.6 328.7 L 350.5 391;
+                M 338 282 L 419.1 316.3 L 360 381.5;
+                M 338 282 L 422.8 305.5 L 373 378;
+                M 338 282 L 423.7 302 L 386 381.5;
+                M 338 282 L 422.3 307.2 L 395.5 391;
+                M 338 282 L 418.2 318.1 L 399 404
+              " />
+            </path>
+            <!-- 近侧陶瓷白机械护腿甲 -->
+            <path fill="none" stroke="#F8FAFC" stroke-width="15.5" stroke-linecap="round">
+              <animate attributeName="d" dur="1.2s" repeatCount="indefinite" values="
+                M 338 282 L 382.1 301.9;
+                M 338 282 L 378.4 308.7;
+                M 338 282 L 374.2 314.1;
+                M 338 282 L 371.3 317.1;
+                M 338 282 L 370.7 317.7;
+                M 338 282 L 372.2 316.3;
+                M 338 282 L 375.2 313;
+                M 338 282 L 379 307.7;
+                M 338 282 L 382.6 300.9;
+                M 338 282 L 384.6 294.9;
+                M 338 282 L 385.1 293;
+                M 338 282 L 384.4 295.9;
+                M 338 282 L 382.1 301.9
+              " />
+            </path>
+
+            <!-- 近侧碳纤维曲柄、卡锁脚踏与流线足掌 -->
+            <g>
+              <animateTransform attributeName="transform" type="rotate" from="0 375 410" to="360 375 410" dur="1.2s" repeatCount="indefinite" />
+              <line x1="375" y1="410" x2="401" y2="410" stroke="#334155" stroke-width="6.5" stroke-linecap="round" />
+              <line x1="377" y1="410" x2="399" y2="410" stroke="#94A3B8" stroke-width="1.4" stroke-linecap="round" />
+              <circle cx="375" cy="410" r="4.5" fill="#00E5FF" />
+
+              <g transform="translate(401, 410)">
+                <g>
+                  <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="-360 0 0" dur="1.2s" repeatCount="indefinite" />
+                  <circle cx="-2" cy="-6" r="4.2" fill="#FF6B35" />
+                  <path d="M-7 -7 L2 -7 L18 -3 C20 -3 20 -1 16 -1 L-9 -1 C-11 -1 -11 -5 -7 -7 Z" fill="#FF6B35" />
+                  <path d="M-1 -5 L13 -2" fill="none" stroke="#FF3B5C" stroke-width="1.3" stroke-linecap="round" />
+                  <rect x="-12" y="-3" width="24" height="5.5" rx="2" fill="#0F172A" stroke="#00E5FF" stroke-width="1" />
+                </g>
+              </g>
+            </g>
+          </g>
+
+          <!-- ==================== CFD 风洞空气流线与高速激光粒子 ==================== -->
+          <g fill="none" stroke-linecap="round">
+            <!-- 贴合头盔与鸟喙上缘的静态呼吸风洞气动流线 -->
+            <path d="M598 156 Q490 105 340 118 T170 142" stroke="#00E5FF" stroke-width="1.3" stroke-dasharray="70 180" opacity="0.55">
+              <animate attributeName="stroke-dashoffset" from="0" to="250" dur="0.9s" repeatCount="indefinite" />
+            </path>
+            <path d="M604 176 Q480 220 330 218 T150 232" stroke="#FFFFFF" stroke-width="1" stroke-dasharray="45 195" opacity="0.35">
+              <animate attributeName="stroke-dashoffset" from="30" to="270" dur="1.1s" repeatCount="indefinite" />
+            </path>
+
+            <!-- 穿梭风线 -->
+            <line x1="200" y1="95" x2="295" y2="95" stroke="#00E5FF" stroke-width="1.8">
+              <animateTransform attributeName="transform" type="translate" from="620 0" to="-420 0" dur="0.8s" repeatCount="indefinite" />
+              <animate attributeName="opacity" values="0;0.75;0" dur="0.8s" repeatCount="indefinite" />
+            </line>
+            <line x1="220" y1="316" x2="300" y2="316" stroke="#FF3B5C" stroke-width="1.8">
+              <animateTransform attributeName="transform" type="translate" from="640 0" to="-420 0" dur="0.65s" begin="0.25s" repeatCount="indefinite" />
+              <animate attributeName="opacity" values="0;0.7;0" dur="0.65s" begin="0.25s" repeatCount="indefinite" />
+            </line>
+            <line x1="180" y1="468" x2="245" y2="468" stroke="#00E5FF" stroke-width="2">
+              <animateTransform attributeName="transform" type="translate" from="200 0" to="-360 0" dur="0.55s" repeatCount="indefinite" />
+              <animate attributeName="opacity" values="0;0.85;0" dur="0.55s" repeatCount="indefinite" />
+            </line>
+          </g>
+
+          <!-- ==================== 瑞士极简 HUD 精密界面层 ==================== -->
+          <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" pointer-events="none">
+            <!-- 四角精密定位十字准星 -->
+            <g stroke="#38BDF8" stroke-width="1" opacity="0.4">
+              <path d="M18 24 H28 M23 19 V29" />
+              <path d="M772 24 H782 M777 19 V29" />
+              <path d="M18 576 H28 M23 571 V581" />
+              <path d="M772 576 H782 M777 571 V581" />
+            </g>
+
+            <!-- 左上角系统状态标识 -->
+            <g transform="translate(38, 30)">
+              <circle cx="0" cy="-3.5" r="3" fill="#00E5FF">
+                <animate attributeName="opacity" values="1;0.25;1" dur="1.2s" repeatCount="indefinite" />
+              </circle>
+              <text x="10" y="0" fill="#E2E8F0" font-size="11" font-weight="700" letter-spacing="1.6">AERO-PELICAN // MK.IV</text>
+              <text x="10" y="15" fill="#64748B" font-size="9.5" letter-spacing="1.2">CFD ACTIVE · DRAG 0.19 CD</text>
+            </g>
+
+            <!-- 右上角实时功率与速度遥测 -->
+            <g transform="translate(762, 30)" text-anchor="end">
+              <text x="0" y="0" fill="#00E5FF" font-size="11.5" font-weight="700" letter-spacing="1.5">54.8 KM/H</text>
+              <text x="0" y="15" fill="#94A3B8" font-size="9.5" letter-spacing="1.2">CADENCE 100 RPM · 420 W</text>
+              <!-- 迷你跳动功率柱状条 -->
+              <g transform="translate(-142, -9)" fill="#00E5FF" opacity="0.75">
+                <rect x="0" y="4" width="2.5" height="6" rx="1">
+                  <animate attributeName="height" values="4;10;4" dur="0.6s" repeatCount="indefinite" />
+                  <animate attributeName="y" values="6;0;6" dur="0.6s" repeatCount="indefinite" />
+                </rect>
+                <rect x="5" y="2" width="2.5" height="8" rx="1">
+                  <animate attributeName="height" values="9;3;9" dur="0.6s" repeatCount="indefinite" />
+                  <animate attributeName="y" values="1;7;1" dur="0.6s" repeatCount="indefinite" />
+                </rect>
+                <rect x="10" y="5" width="2.5" height="5" rx="1" fill="#FF3B5C">
+                  <animate attributeName="height" values="5;11;5" dur="0.45s" repeatCount="indefinite" />
+                  <animate attributeName="y" values="5;-1;5" dur="0.45s" repeatCount="indefinite" />
+                </rect>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
