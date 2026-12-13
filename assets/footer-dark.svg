@@ -23,7 +23,7 @@
     <animate attributeName="opacity" values="0.6;1;0.6" dur="3.6s" repeatCount="indefinite"/>
   </circle>
 
-  <text x="600" y="92" text-anchor="middle" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="700" fill="#A3E635" opacity="0.35" filter="url(#ftGlow)">Thanks for scrolling.</text>
-  <text x="600" y="92" text-anchor="middle" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="700" fill="url(#ftText)">Thanks for scrolling.</text>
-  <text x="600" y="122" text-anchor="middle" font-family="'JetBrains Mono', Consolas, Menlo, monospace" font-size="11.5" letter-spacing="3.2" fill="#7E9384">SAY HI IN AN ISSUE · 424635328</text>
+  <text x="600" y="92" text-anchor="middle" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="700" fill="#A3E635" opacity="0.35" filter="url(#ftGlow)">Thanks for scrolling.</text>
+  <text x="600" y="92" text-anchor="middle" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="700" fill="url(#ftText)">Thanks for scrolling.</text>
+  <text x="600" y="122" text-anchor="middle" font-family="'JetBrains Mono', Consolas, Menlo, monospace" font-size="12.5" letter-spacing="3.2" fill="#7E9384">SAY HI IN AN ISSUE · 424635328</text>
 </svg>
