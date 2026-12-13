@@ -84,9 +84,10 @@
     </g>
 
     <g transform="translate(940 180)">
-      <circle r="150" fill="url(#auroraLime)" opacity="0.26"/>
+      <circle r="150" fill="url(#auroraLime)" opacity="0.34"/>
       <circle r="132" stroke="#A3E635" stroke-opacity="0.13" stroke-width="1"/>
       <circle r="132" stroke="#A3E635" stroke-opacity="0.28" stroke-dasharray="1 9" stroke-width="1.2"/>
+      <circle r="104" stroke="#A3E635" stroke-opacity="0.12" stroke-width="1"/>
       <circle r="132" stroke="url(#ringGrad)" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="224 605">
         <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="30s" repeatCount="indefinite"/>
       </circle>
@@ -101,6 +102,10 @@
         <line x1="0" y1="126" x2="0" y2="138"/>
         <line x1="-138" y1="0" x2="-126" y2="0"/>
         <line x1="126" y1="0" x2="138" y2="0"/>
+        <line x1="89.1" y1="-89.1" x2="97.6" y2="-97.6"/>
+        <line x1="89.1" y1="89.1" x2="97.6" y2="97.6"/>
+        <line x1="-89.1" y1="89.1" x2="-97.6" y2="97.6"/>
+        <line x1="-89.1" y1="-89.1" x2="-97.6" y2="-97.6"/>
       </g>
       <g>
         <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="48s" repeatCount="indefinite"/>
@@ -153,6 +158,9 @@
       </circle>
 
       <text x="88" y="344" font-size="13" letter-spacing="3.2" fill="#667A6B" font-family="'JetBrains Mono', Consolas, Menlo, monospace">THEN I MAKE THEM RUN BETTER.</text>
+
+      <text x="1104" y="44" text-anchor="end" font-size="11" letter-spacing="3" fill="#667A6B" font-family="'JetBrains Mono', Consolas, Menlo, monospace">OPEN SOURCE</text>
+      <text x="1104" y="340" text-anchor="end" font-size="11" letter-spacing="3" fill="#667A6B" font-family="'JetBrains Mono', Consolas, Menlo, monospace">GITHUB / SINCE 2023</text>
     </g>
   </g>
 
