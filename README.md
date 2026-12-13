@@ -83,10 +83,10 @@
 ## 04 — Off the Clock
 
 <p align="center">
-  <img src="assets/aero-pelican.webp" width="80%" loading="lazy" decoding="async" alt="AERO-PELICAN MK.IV — 一只骑着概念单车的鹈鹕，无缝循环动画" />
+  <img src="assets/pelican-cycling.webp" width="80%" alt="海岸巡游的鹈鹕 — 骑单车的鹈鹕循环动画" />
 </p>
 
-<p align="center"><sub>AERO-PELICAN MK.IV：下班后的风洞测试。一只鹈鹕，一台概念单车，一条不会停的赛道。</sub></p>
+<p align="center"><sub>海岸巡游的鹈鹕：下班后沿海岸线骑一圈，风把围巾吹成波浪。</sub></p>
 
 <p align="center">
   <picture>
