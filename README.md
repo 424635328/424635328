@@ -5,10 +5,7 @@
   </picture>
 </p>
 
-我是 Tony（@424635328）。口味很杂——这六个项目里，猫和优化算法各占三分之一，剩下两个用来证明我还会干点别的。
-做东西的习惯：先让它跑起来，再让它跑得好看一点。
-
-> 自评「绣花枕头」，好在针脚都留在仓库里。
+> 「绣花枕头」
 
 <p align="center">
   <picture>
@@ -96,5 +93,3 @@
     <img src="assets/footer-light-2.svg" width="100%" alt="Thanks for scrolling. Say hi in an issue.">
   </picture>
 </p>
-
-<sub>想聊项目，去任意仓库开个 issue；觉得哪行不对，欢迎 PR。</sub>
